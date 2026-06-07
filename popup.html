@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShareSafe</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <h1>ShareSafe</h1>
+      <p class="subtitle">Privacy shield for meetings</p>
+
+      <label class="row">
+        <span>Extension enabled</span>
+        <input id="enabled" type="checkbox" />
+      </label>
+
+      <label class="row">
+        <span>Auto-detect Meet/Zoom</span>
+        <input id="autoDetect" type="checkbox" />
+      </label>
+
+      <label class="row">
+        <span>Manual meeting mode</span>
+        <input id="manualMeetingMode" type="checkbox" />
+      </label>
+
+      <section class="status">
+        <p>Meeting tab detected: <strong id="detected">No</strong></p>
+        <p>Meeting mode active: <strong id="active">No</strong></p>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
